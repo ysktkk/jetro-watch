@@ -1,7 +1,7 @@
 {
   "state": "blocked",
-  "last_attempt_at": "2026-12-07T19:04:42Z",
-  "last_attempt_date_jst": "2026-12-08",
+  "last_attempt_at": "2026-12-08T18:09:03Z",
+  "last_attempt_date_jst": "2026-12-09",
   "http_status": "403",
   "detail": "ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much tr",
   "endpoint": "https://www.jetro.go.jp/view_interface.php",
@@ -9,8 +9,8 @@
   "fallback_reason": null,
   "last_success_at": "2026-12-03T07:00:37Z",
   "last_success_date_jst": "2026-12-03",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "failing_since_date_jst": "2026-12-04",
-  "escalate": false,
+  "escalate": true,
   "escalate_after": 3
 }
