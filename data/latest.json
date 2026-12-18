@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-17T12:52:52Z",
+  "collected_at": "2026-12-18T12:32:52Z",
   "source": "static_json",
   "window": {
-    "from": "2026/11/17",
-    "to": "2026/12/17"
+    "from": "2026/11/18",
+    "to": "2026/12/18"
   },
-  "server_total": 2215,
-  "collected": 2215,
+  "server_total": 2122,
+  "collected": 2122,
   "count_match": true,
   "by_feed": {
-    "local": 384,
-    "national": 1831
+    "local": 337,
+    "national": 1785
   },
   "new_count": 0,
   "new_by_feed": {
@@ -32,20 +32,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/006df43dfa4fa8b1.html",
       "key": "local:006df43dfa4fa8b1"
-    },
-    {
-      "xid": 83685,
-      "aid": "00bc2d98ae0f0a5e",
-      "title": "平野川分水路排水機場外７施設で使用する電気の調達 予定使用電力量 950,995キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/00bc2d98ae0f0a5e.html",
-      "key": "local:00bc2d98ae0f0a5e"
     },
     {
       "xid": 84106,
@@ -202,20 +188,6 @@
       "key": "local:07c9428a9d36c30a"
     },
     {
-      "xid": 83670,
-      "aid": "086d58659340608c",
-      "title": "学校への再生可能エネルギー等導入事業（令和８年度公募）（その２） 一式",
-      "date": "2026年11月17日",
-      "agency": "横浜市",
-      "location": "神奈川県",
-      "cats": "0026",
-      "deadline": "2027年01月29日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/086d58659340608c.html",
-      "key": "local:086d58659340608c"
-    },
-    {
       "xid": 84079,
       "aid": "0ac39fe5f145e5b0",
       "title": "茨城県企業局県西水道事務所各浄水場等で使用する電気約18,642,740キロワット時の供給",
@@ -244,20 +216,6 @@
       "key": "local:0b13ff52752dfb6e"
     },
     {
-      "xid": 83702,
-      "aid": "0b6e5d0e9ee8ab6c",
-      "title": "寝屋川流域下水道川俣水みらいセンター外しさ収集運搬処分業務 発注予定数量 771トン",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0078",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/0b6e5d0e9ee8ab6c.html",
-      "key": "local:0b6e5d0e9ee8ab6c"
-    },
-    {
       "xid": 84009,
       "aid": "0c75f4505ae5b417",
       "title": "高精度放射線治療装置システム一式の購入",
@@ -270,20 +228,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/0c75f4505ae5b417.html",
       "key": "local:0c75f4505ae5b417"
-    },
-    {
-      "xid": 83713,
-      "aid": "0c88627e54e345af",
-      "title": "名古屋市立大学 滝子施設の電力調達（令和9年度）年間予定使用電力量 4,630,000kWh",
-      "date": "2026年11月17日",
-      "agency": "公立大学法人名古屋市立大学",
-      "location": "愛知県",
-      "cats": "0026",
-      "deadline": "2027年01月27日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/0c88627e54e345af.html",
-      "key": "local:0c88627e54e345af"
     },
     {
       "xid": 84034,
@@ -328,20 +272,6 @@
       "key": "local:111b2ce1f181e1e9"
     },
     {
-      "xid": 83673,
-      "aid": "126abc7d24c98701",
-      "title": "岡山県税務システム専用機器（仕様指定）更新に係る機器借上げ及び保守",
-      "date": "2026年11月17日",
-      "agency": "岡山県",
-      "location": "岡山県",
-      "cats": "0014|0027|0082",
-      "deadline": "2026年12月28日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/126abc7d24c98701.html",
-      "key": "local:126abc7d24c98701"
-    },
-    {
       "xid": 83908,
       "aid": "13b5cb7495e33806",
       "title": "内視鏡システムの借入れ",
@@ -354,20 +284,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/13b5cb7495e33806.html",
       "key": "local:13b5cb7495e33806"
-    },
-    {
-      "xid": 83668,
-      "aid": "145bd4f01ad07d2c",
-      "title": "利根川右岸流域下水道汚泥（脱水ケーキ・しさ）収集運搬業務委託",
-      "date": "2026年11月17日",
-      "agency": "埼玉県",
-      "location": "埼玉県",
-      "cats": "0078",
-      "deadline": "2026年12月23日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/145bd4f01ad07d2c.html",
-      "key": "local:145bd4f01ad07d2c"
     },
     {
       "xid": 83849,
@@ -552,20 +468,6 @@
       "key": "local:1c53f7c2ed8840bf"
     },
     {
-      "xid": 83696,
-      "aid": "1d941e66560b8571",
-      "title": "大阪府警察門真運転免許試験場で使用する電気の調達 予定使用電力量 3,284,000キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/1d941e66560b8571.html",
-      "key": "local:1d941e66560b8571"
-    },
-    {
       "xid": 84109,
       "aid": "1d94b5583c8238e8",
       "title": "電気メス 一式",
@@ -592,20 +494,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/1d9c71a9203b3eba.html",
       "key": "local:1d9c71a9203b3eba"
-    },
-    {
-      "xid": 83699,
-      "aid": "1de43474b6213864",
-      "title": "大阪府中央子ども家庭センター（本館）外９施設で使用する電気の調達 予定使用電力量 2,513,990キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/1de43474b6213864.html",
-      "key": "local:1de43474b6213864"
     },
     {
       "xid": 84076,
@@ -776,34 +664,6 @@
       "key": "local:26fcc544e2a5b76a"
     },
     {
-      "xid": 83688,
-      "aid": "2765f4b7424b55f9",
-      "title": "大阪府立港高等学校他41校で使用する電気の調達 予定使用電力量 16,596,161キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/2765f4b7424b55f9.html",
-      "key": "local:2765f4b7424b55f9"
-    },
-    {
-      "xid": 83848,
-      "aid": "2810310301258ef5",
-      "title": "ネットワーク装置（東部総合職業技術校） 一式",
-      "date": "2026年11月24日",
-      "agency": "神奈川県",
-      "location": "神奈川県",
-      "cats": "0015|0028",
-      "deadline": "2026年12月17日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/2810310301258ef5.html",
-      "key": "local:2810310301258ef5"
-    },
-    {
       "xid": 83951,
       "aid": "28991d1b10dbcfa9",
       "title": "大阪市立美術館ほか３館で使用する電気調達（長期継続契約）",
@@ -816,20 +676,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/28991d1b10dbcfa9.html",
       "key": "local:28991d1b10dbcfa9"
-    },
-    {
-      "xid": 83674,
-      "aid": "2944cf18161de3ad",
-      "title": "岡山県税務システム専用機器（機種指定）更新に係る機器借上げ及び保守",
-      "date": "2026年11月17日",
-      "agency": "岡山県",
-      "location": "岡山県",
-      "cats": "0014|0027|0082",
-      "deadline": "2026年12月28日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/2944cf18161de3ad.html",
-      "key": "local:2944cf18161de3ad"
     },
     {
       "xid": 84136,
@@ -958,34 +804,6 @@
       "key": "local:2f6a8dcde6049261"
     },
     {
-      "xid": 83690,
-      "aid": "2fa89127e970c006",
-      "title": "安威川流域下水道外味舌ポンプ場外４施設で使用する電気の調達 予定使用電力量 2,435,864キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/2fa89127e970c006.html",
-      "key": "local:2fa89127e970c006"
-    },
-    {
-      "xid": 83669,
-      "aid": "30e7abad2ba45660",
-      "title": "ア 本市施設産業廃棄物処分業務委託（北部Ａ、Ｅ、Ｆブロック） 一式 イ 本市施設産業廃棄物処分業務委託（南東部Ｂ、Ｄブロック） 一式 ウ 本市施設産業廃棄物処分業務委託（南西部Ｃ、Ｇブロック） 一式",
-      "date": "2026年11月17日",
-      "agency": "横浜市",
-      "location": "神奈川県",
-      "cats": "0078",
-      "deadline": "2026年12月23日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/30e7abad2ba45660.html",
-      "key": "local:30e7abad2ba45660"
-    },
-    {
       "xid": 84113,
       "aid": "316163dc9e19f7ab",
       "title": "神奈川県立小田原支援学校大井分教室管理業務委託",
@@ -1054,34 +872,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/330093ed75bb5d39.html",
       "key": "local:330093ed75bb5d39"
-    },
-    {
-      "xid": 83698,
-      "aid": "3329ba46bec48431",
-      "title": "大阪府堺警察署外18施設で使用する電気の調達 予定使用電力量 9,112,743キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/3329ba46bec48431.html",
-      "key": "local:3329ba46bec48431"
-    },
-    {
-      "xid": 83709,
-      "aid": "333e69d97cd3f4ef",
-      "title": "乗用自動車の賃貸借（原子力環境センター）　一式（１月当たりの単価）　１台分",
-      "date": "2026年11月17日",
-      "agency": "北海道",
-      "location": "北海道",
-      "cats": "0017",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/333e69d97cd3f4ef.html",
-      "key": "local:333e69d97cd3f4ef"
     },
     {
       "xid": 83805,
@@ -1180,20 +970,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/371ea40dcc54e079.html",
       "key": "local:371ea40dcc54e079"
-    },
-    {
-      "xid": 83711,
-      "aid": "37335c27ba64a6ca",
-      "title": "公立大学法人横浜市立大学附属市民総合医療センター都市ガス約2,800,000m3の供給",
-      "date": "2026年11月17日",
-      "agency": "公立大学法人横浜市立大学",
-      "location": "神奈川県",
-      "cats": "0002",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/37335c27ba64a6ca.html",
-      "key": "local:37335c27ba64a6ca"
     },
     {
       "xid": 84241,
@@ -1546,20 +1322,6 @@
       "key": "local:4d52129ff7d37929"
     },
     {
-      "xid": 83675,
-      "aid": "4d5e22f52a8081bb",
-      "title": "家庭ごみ収集用指定袋 ４５０万枚",
-      "date": "2026年11月17日",
-      "agency": "北九州市",
-      "location": "福岡県",
-      "cats": "0005",
-      "deadline": "2027年01月12日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/4d5e22f52a8081bb.html",
-      "key": "local:4d5e22f52a8081bb"
-    },
-    {
       "xid": 83807,
       "aid": "4dbc2adac7e5f9eb",
       "title": "救助工作車２型（ポンプ付）",
@@ -1602,20 +1364,6 @@
       "key": "local:4fa2880d165fc759"
     },
     {
-      "xid": 83689,
-      "aid": "532f2c9d2a1188be",
-      "title": "大阪府大淀警察署外36施設で使用する電気の調達 予定使用電力量 16,913,107キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/532f2c9d2a1188be.html",
-      "key": "local:532f2c9d2a1188be"
-    },
-    {
       "xid": 84001,
       "aid": "53ab94c3b5727a2a",
       "title": "岡山市立足守小学校他１２２岡山市立小・中・義務教育学校で使用する電気 予定使用電力量 １年分 ２０，０２３，５００ kWh 内訳については、仕様書別紙２参照",
@@ -1630,20 +1378,6 @@
       "key": "local:53ab94c3b5727a2a"
     },
     {
-      "xid": 83678,
-      "aid": "549f11b8f2a02496",
-      "title": "市営住宅屋上を活用した太陽光発電設備導入事業（その１）",
-      "date": "2026年11月17日",
-      "agency": "川崎市",
-      "location": "神奈川県",
-      "cats": "0026",
-      "deadline": "2027年01月15日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/549f11b8f2a02496.html",
-      "key": "local:549f11b8f2a02496"
-    },
-    {
       "xid": 84177,
       "aid": "57d4f17be450ce63",
       "title": "ア 調達件名 岩手県立盛岡第一高等学校ほか40施設で使用する電気の供給 (ア) 契約電力 3,966キロワット (イ) 予定使用電力量 9,024,982キロワット時 イ 調達件名 岩手県立盛岡第二高等学校ほか47施設で使用する電気の供給 (ア) 契約電力 5,604キロワット (イ) 予定使用電力量 8,472,041キロワット時",
@@ -1656,20 +1390,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/57d4f17be450ce63.html",
       "key": "local:57d4f17be450ce63"
-    },
-    {
-      "xid": 83682,
-      "aid": "58a4499373175b69",
-      "title": "大和川下流流域下水道川面中継ポンプ場外８施設で使用する電気の調達 予定使用電力量 2,652,379キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/58a4499373175b69.html",
-      "key": "local:58a4499373175b69"
     },
     {
       "xid": 84039,
@@ -1910,20 +1630,6 @@
       "key": "local:6319f9e3359f4faf"
     },
     {
-      "xid": 83687,
-      "aid": "638e5b7256cf9fae",
-      "title": "大阪府立大阪北視覚支援学校他52校で使用する電気の調達 予定使用電力量 12,681,175キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/638e5b7256cf9fae.html",
-      "key": "local:638e5b7256cf9fae"
-    },
-    {
       "xid": 84170,
       "aid": "644d472fd22447ed",
       "title": "県立奈良南高等学校吉野学舎コンピュータ等の借入れ",
@@ -2078,20 +1784,6 @@
       "key": "local:69af4df83b17081f"
     },
     {
-      "xid": 83679,
-      "aid": "6a344fac2ab253ee",
-      "title": "大阪府本庁舎（本館、別館）で使用する再生可能エネルギー100％電気の調達 予定使用電力量 4,328,950キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/6a344fac2ab253ee.html",
-      "key": "local:6a344fac2ab253ee"
-    },
-    {
       "xid": 84040,
       "aid": "6acc648ff7a7becb",
       "title": "宮城県立病院機構情報系LAN用パソコン等賃貸借業務",
@@ -2232,20 +1924,6 @@
       "key": "local:6f2329344e8989e7"
     },
     {
-      "xid": 83695,
-      "aid": "6ff48f9e58b16d04",
-      "title": "大阪府警察本部本庁舎で使用する電気の調達 予定使用電力量 16,274,000キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/6ff48f9e58b16d04.html",
-      "key": "local:6ff48f9e58b16d04"
-    },
-    {
       "xid": 83800,
       "aid": "707fc46a82474e47",
       "title": "防災統括室 避難所環境改善に係る防災用資機材の購入",
@@ -2342,34 +2020,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/7683ae109fd2c87c.html",
       "key": "local:7683ae109fd2c87c"
-    },
-    {
-      "xid": 83708,
-      "aid": "77b335e6ac3ab240",
-      "title": "パーソナルコンピュータ及び周辺機器　一式 ア　パーソナルコンピュータ（デスクトップ型）　６台 イ　ディスプレイ　６台 ウ　外付けＨＤＤ　１台 エ　アプリーケーションソフトウェア　６台分",
-      "date": "2026年11月17日",
-      "agency": "北海道",
-      "location": "北海道",
-      "cats": "0014|0027|0071",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/77b335e6ac3ab240.html",
-      "key": "local:77b335e6ac3ab240"
-    },
-    {
-      "xid": 83706,
-      "aid": "783d50e4258e2986",
-      "title": "次期税務情報システムの構築及び運用・保守業務",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0027|0071",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/783d50e4258e2986.html",
-      "key": "local:783d50e4258e2986"
     },
     {
       "xid": 83980,
@@ -2484,20 +2134,6 @@
       "key": "local:81229ccb0804e1a3"
     },
     {
-      "xid": 83715,
-      "aid": "815bf1f25a06e644",
-      "title": "検査機器・保守・試薬 一括調達",
-      "date": "2026年11月17日",
-      "agency": "地方独立行政法人堺市立病院機構",
-      "location": "大阪府",
-      "cats": "0004|0022|0031",
-      "deadline": "2026年12月28日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/815bf1f25a06e644.html",
-      "key": "local:815bf1f25a06e644"
-    },
-    {
       "xid": 83770,
       "aid": "820b384e90951b41",
       "title": "令和９年度海老名本部の電力購入 ４，７７３，５２０キロワット時",
@@ -2608,20 +2244,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/86380c43c2ed0d38.html",
       "key": "local:86380c43c2ed0d38"
-    },
-    {
-      "xid": 83705,
-      "aid": "87c7b85d4dbd5d4c",
-      "title": "大阪府なにわ北府税事務所外６施設で使用する電気の調達 予定使用電力量 1,952,268キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/87c7b85d4dbd5d4c.html",
-      "key": "local:87c7b85d4dbd5d4c"
     },
     {
       "xid": 84200,
@@ -2804,20 +2426,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/8e70a20c04b43afa.html",
       "key": "local:8e70a20c04b43afa"
-    },
-    {
-      "xid": 83707,
-      "aid": "8e8bad05e156deb7",
-      "title": "一般投票用紙 13,186,000枚 点字投票用紙 31,800枚",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0076",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/8e8bad05e156deb7.html",
-      "key": "local:8e8bad05e156deb7"
     },
     {
       "xid": 83946,
@@ -3128,20 +2736,6 @@
       "key": "local:9bfff8f01c22eba1"
     },
     {
-      "xid": 83692,
-      "aid": "9cca82e4e42e9bf4",
-      "title": "大阪府立泉陽高等学校他29校で使用する電気の調達 予定使用電力量 12,567,924キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/9cca82e4e42e9bf4.html",
-      "key": "local:9cca82e4e42e9bf4"
-    },
-    {
       "xid": 84253,
       "aid": "9cd4520df5cede25",
       "title": "広島市水道局高陽取水場で使用する電気 予定使用電力量 ２４，９５８，４９８ｋＷｈ（１年間）",
@@ -3238,20 +2832,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/a1d408a5e3479992.html",
       "key": "local:a1d408a5e3479992"
-    },
-    {
-      "xid": 83684,
-      "aid": "a1fe1cc896cc95aa",
-      "title": "大阪府計量検定所外５施設で使用する電気の調達 予定使用電力量 1,584,305キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/a1fe1cc896cc95aa.html",
-      "key": "local:a1fe1cc896cc95aa"
     },
     {
       "xid": 83808,
@@ -3394,20 +2974,6 @@
       "key": "local:a76b82fff5f95ff5"
     },
     {
-      "xid": 83683,
-      "aid": "a8102b657c0e3747",
-      "title": "大阪府中河内府民センタービル外９施設で使用する電気の調達 予定使用電力量 1,939,915キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/a8102b657c0e3747.html",
-      "key": "local:a8102b657c0e3747"
-    },
-    {
       "xid": 83976,
       "aid": "a820f10029d16390",
       "title": "浅草線三田駅リニューアル工事",
@@ -3462,20 +3028,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/a91ad4e0f0f045f5.html",
       "key": "local:a91ad4e0f0f045f5"
-    },
-    {
-      "xid": 83672,
-      "aid": "aaf7d15d867b3acf",
-      "title": "神戸市地域エネルギー電力供給事業",
-      "date": "2026年11月17日",
-      "agency": "神戸市",
-      "location": "兵庫県",
-      "cats": "0026",
-      "deadline": "2026年12月28日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/aaf7d15d867b3acf.html",
-      "key": "local:aaf7d15d867b3acf"
     },
     {
       "xid": 84082,
@@ -3574,34 +3126,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/b1c05819a8d8a4a6.html",
       "key": "local:b1c05819a8d8a4a6"
-    },
-    {
-      "xid": 83677,
-      "aid": "b1fc8213985651b4",
-      "title": "鳥取県教育委員会におけるマイクロソフト社教育機関向けライセンス調達業務 一式",
-      "date": "2026年11月17日",
-      "agency": "鳥取県",
-      "location": "鳥取県",
-      "cats": "0014|0027|0071",
-      "deadline": "2027年01月12日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/b1fc8213985651b4.html",
-      "key": "local:b1fc8213985651b4"
-    },
-    {
-      "xid": 83671,
-      "aid": "b306dfb53c632aea",
-      "title": "県央特別支援学校一般備品 一式",
-      "date": "2026年11月17日",
-      "agency": "新潟県",
-      "location": "新潟県",
-      "cats": "0023",
-      "deadline": "2026年12月24日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/b306dfb53c632aea.html",
-      "key": "local:b306dfb53c632aea"
     },
     {
       "xid": 83841,
@@ -3828,20 +3352,6 @@
       "key": "local:bbf5afab33484e8c"
     },
     {
-      "xid": 83712,
-      "aid": "bc1c58d08116b74a",
-      "title": "名古屋市立大学 桜山施設の電力調達（令和9年度）年間予定使用電力量 35,573,000kWh",
-      "date": "2026年11月17日",
-      "agency": "公立大学法人名古屋市立大学",
-      "location": "愛知県",
-      "cats": "0026",
-      "deadline": "2027年01月27日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/bc1c58d08116b74a.html",
-      "key": "local:bc1c58d08116b74a"
-    },
-    {
       "xid": 84010,
       "aid": "bc5376c8e6efcf39",
       "title": "栃木県下水道資源化工場で使用する重油（JIS　K2205　１種１号）127kL（購入見込数量）",
@@ -3966,20 +3476,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/c0eccead606e512a.html",
       "key": "local:c0eccead606e512a"
-    },
-    {
-      "xid": 83680,
-      "aid": "c10ee0c1f1c1350a",
-      "title": "大阪府咲洲庁舎で使用する電気の調達 予定使用電力量 11,575,901キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/c10ee0c1f1c1350a.html",
-      "key": "local:c10ee0c1f1c1350a"
     },
     {
       "xid": 83966,
@@ -4248,20 +3744,6 @@
       "key": "local:ce0d11b287f59c8e"
     },
     {
-      "xid": 83694,
-      "aid": "ce15d6c9391b74f5",
-      "title": "寝屋川流域下水道菊水ポンプ場外10施設で使用する電気の調達 予定使用電力量 5,985,399キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/ce15d6c9391b74f5.html",
-      "key": "local:ce15d6c9391b74f5"
-    },
-    {
       "xid": 84134,
       "aid": "ce2833d2f34e15d7",
       "title": "北足立市場で使用する電気の需給(単価契約)",
@@ -4374,20 +3856,6 @@
       "key": "local:d3e25308d400f3db"
     },
     {
-      "xid": 83710,
-      "aid": "d479a5d9ece27a09",
-      "title": "ア （単価契約）電力の供給（中央卸売市場第一市場） イ （単価契約）電力の供給（中央卸売市場第二市場） ウ （単価契約）電力の供給（北部クリーンセンター） エ （単価契約）電力の供給（東北部クリーンセンター） オ （単価契約）電力の供給（南部クリーンセンター） カ （単価契約）電力の供給（市庁舎（本庁舎、西庁舎、北庁舎）） キ （単価契約）電力の供給（消防局本部庁舎） ク （単価契約）電力の供給（京都市立小学校・中学校・高等学校・総合支援学校（全233校）） ケ （単価契約）電力の供給（北区役所・本庁舎ほか16施設） コ （単価契約）電力の供給（美術館本館新館・別館） サ （単価契約）電力の供給（旧北部まち美化事務所 ほか９施設）",
-      "date": "2026年11月17日",
-      "agency": "京都市",
-      "location": "京都府",
-      "cats": "0026",
-      "deadline": "2027年01月28日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/d479a5d9ece27a09.html",
-      "key": "local:d479a5d9ece27a09"
-    },
-    {
       "xid": 84257,
       "aid": "d4a8674a6d4cc176",
       "title": "福岡市高速鉄道１・２号線電力供給",
@@ -4444,20 +3912,6 @@
       "key": "local:d6a41181d5811bb4"
     },
     {
-      "xid": 83704,
-      "aid": "d6e3faf369d175a4",
-      "title": "安威川流域下水道中央水みらいセンター外沈砂しさ収集運搬処分業務 発注予定数量 1,200トン",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0078",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/d6e3faf369d175a4.html",
-      "key": "local:d6e3faf369d175a4"
-    },
-    {
       "xid": 83984,
       "aid": "d75a2b3f3ee8feb4",
       "title": "特種用途自動車(救助車Ⅳ型・１号車(スタッドレスタイヤ付き))外１点の買入れ",
@@ -4484,20 +3938,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/d854cb2f9c7db1db.html",
       "key": "local:d854cb2f9c7db1db"
-    },
-    {
-      "xid": 83701,
-      "aid": "d85a71bb526f1675",
-      "title": "寝屋川流域下水道鴻池水みらいセンター外しさ収集運搬処分業務 発注予定数量 957トン",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0078",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/d85a71bb526f1675.html",
-      "key": "local:d85a71bb526f1675"
     },
     {
       "xid": 83772,
@@ -4582,20 +4022,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/db52ef17f8f153ce.html",
       "key": "local:db52ef17f8f153ce"
-    },
-    {
-      "xid": 83700,
-      "aid": "dbb3b94ac9275e35",
-      "title": "淀川右岸流域下水道高槻水みらいセンター外沈砂しさ収集運搬処分業務 発注予定数量 756トン",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0078",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/dbb3b94ac9275e35.html",
-      "key": "local:dbb3b94ac9275e35"
     },
     {
       "xid": 84006,
@@ -4694,34 +4120,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/dfa72a2b6a2870a6.html",
       "key": "local:dfa72a2b6a2870a6"
-    },
-    {
-      "xid": 83681,
-      "aid": "e05e95c0c8e78497",
-      "title": "大阪府池田保健所外９施設で使用する電気の調達 予定使用電力量 1,564,992キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/e05e95c0c8e78497.html",
-      "key": "local:e05e95c0c8e78497"
-    },
-    {
-      "xid": 83691,
-      "aid": "e095ea41ee691964",
-      "title": "大阪府立枚方高等学校他27校で使用する電気の調達 予定使用電力量 8,303,286キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/e095ea41ee691964.html",
-      "key": "local:e095ea41ee691964"
     },
     {
       "xid": 84278,
@@ -4878,20 +4276,6 @@
       "key": "local:e834799f7a4f68e7"
     },
     {
-      "xid": 83697,
-      "aid": "e8f2f37e22db1846",
-      "title": "大阪府枚方警察署外19施設で使用する電気の調達 予定使用電力量 9,872,936キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/e8f2f37e22db1846.html",
-      "key": "local:e8f2f37e22db1846"
-    },
-    {
       "xid": 83747,
       "aid": "ea55485525280e2b",
       "title": "令和９年度マイナンバーカード等移送業務",
@@ -4932,20 +4316,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/edc8e9f0c4db1551.html",
       "key": "local:edc8e9f0c4db1551"
-    },
-    {
-      "xid": 83686,
-      "aid": "ee1f165d4ddb7c14",
-      "title": "大阪府立園芸高等学校他28校で使用する電気の調達 予定使用電力量 9,123,215キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/ee1f165d4ddb7c14.html",
-      "key": "local:ee1f165d4ddb7c14"
     },
     {
       "xid": 84123,
@@ -5242,20 +4612,6 @@
       "key": "local:fca4815e436ef89e"
     },
     {
-      "xid": 83693,
-      "aid": "fca5e04706f662b9",
-      "title": "大阪府立岸和田高等学校他９校で使用する電気の調達 予定使用電力量 3,662,234キロワット時",
-      "date": "2026年11月17日",
-      "agency": "大阪府",
-      "location": "大阪府",
-      "cats": "0026",
-      "deadline": "2027年01月07日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/fca5e04706f662b9.html",
-      "key": "local:fca5e04706f662b9"
-    },
-    {
       "xid": 84267,
       "aid": "fcade920896a82b9",
       "title": "母子・父子・寡婦福祉資金貸付金システムの構築及び運用・保守業務 一式",
@@ -5368,20 +4724,6 @@
       "key": "local:ff85273bf083ef03"
     },
     {
-      "xid": 83714,
-      "aid": "fff3af9b967a3415",
-      "title": "名古屋市立大学 田辺通施設の電力調達（令和9年度）年間予定使用電力量 6,689,000kWh",
-      "date": "2026年11月17日",
-      "agency": "公立大学法人名古屋市立大学",
-      "location": "愛知県",
-      "cats": "0026",
-      "deadline": "2027年01月27日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/fff3af9b967a3415.html",
-      "key": "local:fff3af9b967a3415"
-    },
-    {
       "xid": 84163,
       "aid": "fffbc85aefcee916",
       "title": "さわやかちば県民プラザで使用する電力 予定電力量 １，６８４，０００キロワット時",
@@ -5394,538 +4736,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/fffbc85aefcee916.html",
       "key": "local:fffbc85aefcee916"
-    },
-    {
-      "xid": 408393,
-      "aid": "2026111700010001",
-      "title": "本庁舎で使用する電気の供給　契約電力2，800kW　年間使用予定電力量6，644，000kWh",
-      "date": "2026年11月17日",
-      "agency": "衆議院",
-      "location": "東京都",
-      "cats": "0026",
-      "deadline": "2027年02月01日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408393/2026111700010001.html",
-      "key": "national:2026111700010001"
-    },
-    {
-      "xid": 408428,
-      "aid": "2026111700010002",
-      "title": "国際子ども図書館で使用する電気の供給　契約電力640kW　年間使用予定電力量1，073，000kWh",
-      "date": "2026年11月17日",
-      "agency": "衆議院",
-      "location": "東京都",
-      "cats": "0026",
-      "deadline": "2027年02月01日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408428/2026111700010002.html",
-      "key": "national:2026111700010002"
-    },
-    {
-      "xid": 408427,
-      "aid": "2026111700010003",
-      "title": "本庁舎で使用するガスの供給　予定最大時間流量　430立方メートル／時　予定年間ガス使用量　501，000立方メートル",
-      "date": "2026年11月17日",
-      "agency": "衆議院",
-      "location": "東京都",
-      "cats": "0026",
-      "deadline": "2027年02月01日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408427/2026111700010003.html",
-      "key": "national:2026111700010003"
-    },
-    {
-      "xid": 408394,
-      "aid": "2026111700020001",
-      "title": "Wiley Online Libraryバックファイル１式の利用",
-      "date": "2026年11月17日",
-      "agency": "衆議院",
-      "location": "京都府",
-      "cats": "0027|0071",
-      "deadline": "2027年01月14日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408394/2026111700020001.html",
-      "key": "national:2026111700020001"
-    },
-    {
-      "xid": 408395,
-      "aid": "2026111700030001",
-      "title": "広島法務総合庁舎ほか11施設で使用する電気　予定契約電力　仕様書のとおり　予定使用電力量　4，107，593 kWh",
-      "date": "2026年11月17日",
-      "agency": "法務省",
-      "location": "広島県",
-      "cats": "0026",
-      "deadline": "2027年01月08日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408395/2026111700030001.html",
-      "key": "national:2026111700030001"
-    },
-    {
-      "xid": 408396,
-      "aid": "2026111700040000",
-      "title": "令和９年度北陸財務局所管合同庁舎外計６施設で使用する電気（共同調達）",
-      "date": "2026年11月17日",
-      "agency": "財務省",
-      "location": "石川県",
-      "cats": "0026",
-      "deadline": "2027年01月14日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408396/2026111700040000.html",
-      "key": "national:2026111700040000"
-    },
-    {
-      "xid": 408397,
-      "aid": "2026111700050000",
-      "title": "スマートフォン決済アプリによる入国旅客等の携帯品等に係る関税等の納付受託業務の委託　一式",
-      "date": "2026年11月17日",
-      "agency": "財務省",
-      "location": "東京都",
-      "cats": "0067",
-      "deadline": "2027年01月21日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408397/2026111700050000.html",
-      "key": "national:2026111700050000"
-    },
-    {
-      "xid": 408398,
-      "aid": "2026111700060000",
-      "title": "令和９年度東京港湾合同庁舎他16庁舎における電気の需給",
-      "date": "2026年11月17日",
-      "agency": "財務省",
-      "location": "東京都",
-      "cats": "0026",
-      "deadline": "2027年01月12日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408398/2026111700060000.html",
-      "key": "national:2026111700060000"
-    },
-    {
-      "xid": 408399,
-      "aid": "2026111700070000",
-      "title": "一般什器（回転椅子外）の購入　一式（電子入札・電子契約方式対象案件）",
-      "date": "2026年11月17日",
-      "agency": "農林水産省",
-      "location": "東京都",
-      "cats": "0026",
-      "deadline": "2027年01月18日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408399/2026111700070000.html",
-      "key": "national:2026111700070000"
-    },
-    {
-      "xid": 408426,
-      "aid": "2026111700080000",
-      "title": "遠賀川河川事務所庁舎外３箇所で使用する電気（電子調達システム対象案件）",
-      "date": "2026年11月17日",
-      "agency": "国土交通省",
-      "location": "福岡県",
-      "cats": "0026",
-      "deadline": "2027年01月20日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408426/2026111700080000.html",
-      "key": "national:2026111700080000"
-    },
-    {
-      "xid": 408400,
-      "aid": "2026111700090001",
-      "title": "圧延油槽等清掃作業並びに産業廃棄物（廃油）収集運搬及び処分業務（広島支局）　一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人造幣局",
-      "location": "大阪府",
-      "cats": "0075|0078",
-      "deadline": "2027年01月12日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408400/2026111700090001.html",
-      "key": "national:2026111700090001"
-    },
-    {
-      "xid": 408401,
-      "aid": "2026111700100000",
-      "title": "試験情報用電子計算機システム開発業務一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人大学入試センター",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2027年01月29日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408401/2026111700100000.html",
-      "key": "national:2026111700100000"
-    },
-    {
-      "xid": 408402,
-      "aid": "2026111700110000",
-      "title": "美術品収蔵庫用収蔵棚（中量ラック及びパレットラック）調達　一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人国立美術館",
-      "location": "石川県",
-      "cats": "0006",
-      "deadline": "2027年01月12日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408402/2026111700110000.html",
-      "key": "national:2026111700110000"
-    },
-    {
-      "xid": 408403,
-      "aid": "2026111700120000",
-      "title": "令和９年度都市ガス需給契約（高度訓練センター及び障害者職業総合センター）　一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人高齢・障害・求職者雇用支援機構",
-      "location": "千葉県",
-      "cats": "0026",
-      "deadline": "2027年01月08日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408403/2026111700120000.html",
-      "key": "national:2026111700120000"
-    },
-    {
-      "xid": 408404,
-      "aid": "2026111700130001",
-      "title": "寝具賃貸借　一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人国立病院機構",
-      "location": "長崎県",
-      "cats": "0007",
-      "deadline": "2027年01月12日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408404/2026111700130001.html",
-      "key": "national:2026111700130001"
-    },
-    {
-      "xid": 408405,
-      "aid": "2026111700140001",
-      "title": "寝具等賃貸借契約",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人国立病院機構",
-      "location": "熊本県",
-      "cats": "0007",
-      "deadline": "2026年12月21日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408405/2026111700140001.html",
-      "key": "national:2026111700140001"
-    },
-    {
-      "xid": 408406,
-      "aid": "2026111700150001",
-      "title": "院内清掃業務委託　一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人国立病院機構",
-      "location": "鹿児島県",
-      "cats": "0075",
-      "deadline": "2026年12月18日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408406/2026111700150001.html",
-      "key": "national:2026111700150001"
-    },
-    {
-      "xid": 408408,
-      "aid": "2026111700170000",
-      "title": "超音波画像診断装置一式の調達",
-      "date": "2026年11月17日",
-      "agency": "国立研究開発法人国立成育医療研究センター",
-      "location": "東京都",
-      "cats": "0022",
-      "deadline": "2027年01月06日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408408/2026111700170000.html",
-      "key": "national:2026111700170000"
-    },
-    {
-      "xid": 408409,
-      "aid": "2026111700180001",
-      "title": "九州労災病院門司メディカルセンターで使用する都市ガス13Ａ　546，500㎥／年",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人労働者健康安全機構",
-      "location": "福岡県",
-      "cats": "0026",
-      "deadline": "2027年01月06日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408409/2026111700180001.html",
-      "key": "national:2026111700180001"
-    },
-    {
-      "xid": 408410,
-      "aid": "2026111700190000",
-      "title": "耐震事業に伴う居住者の住居移転に係る引越業務（神奈川県内４団地、千葉県内１団地）一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人都市再生機構",
-      "location": "東京都",
-      "cats": "0058",
-      "deadline": "2027年02月03日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408410/2026111700190000.html",
-      "key": "national:2026111700190000"
-    },
-    {
-      "xid": 408425,
-      "aid": "2026111700200000",
-      "title": "令和８年度借地方式のＡ市街地住宅の用途廃止事業に伴う居住者移転に係る引越業務　一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人都市再生機構",
-      "location": "大阪府",
-      "cats": "0058",
-      "deadline": "2027年01月18日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408425/2026111700200000.html",
-      "key": "national:2026111700200000"
-    },
-    {
-      "xid": 408411,
-      "aid": "2026111700210001",
-      "title": "福島大学及び附属学校園で使用する電気　一式",
-      "date": "2026年11月17日",
-      "agency": "国立大学法人",
-      "location": "福島県",
-      "cats": "0026",
-      "deadline": "2027年01月06日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408411/2026111700210001.html",
-      "key": "national:2026111700210001"
-    },
-    {
-      "xid": 408412,
-      "aid": "2026111700220001",
-      "title": "廃棄物処理業務（一般廃棄物・産業廃棄物）【本部】　一式",
-      "date": "2026年11月17日",
-      "agency": "日本年金機構",
-      "location": "東京都",
-      "cats": "0078",
-      "deadline": "2027年01月07日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408412/2026111700220001.html",
-      "key": "national:2026111700220001"
-    },
-    {
-      "xid": 408415,
-      "aid": "2026111700230000",
-      "title": "令和９年度那覇港（新港ふ頭地区）岸壁（－10ｍ）（耐震）築造工事（電子入札対象案件）（電子契約対象案件）",
-      "date": "2026年11月17日",
-      "agency": "内閣府",
-      "location": "沖縄県",
-      "cats": "0041",
-      "deadline": "2027年03月23日",
-      "paKind": "入札公告（建設工事）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408415/2026111700230000.html",
-      "key": "national:2026111700230000"
-    },
-    {
-      "xid": 408414,
-      "aid": "2026111700240001",
-      "title": "令和８年度　設楽ダム利水放流設備工事（電子入札対象案件）（電子契約対象案件）",
-      "date": "2026年11月17日",
-      "agency": "国土交通省",
-      "location": "愛知県",
-      "cats": "0041",
-      "deadline": "2027年01月07日",
-      "paKind": "入札公告（建設工事）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408414/2026111700240001.html",
-      "key": "national:2026111700240001"
-    },
-    {
-      "xid": 408430,
-      "aid": "2026111700250000",
-      "title": "令和８～10年度中間貯蔵浸出水処理設備設置工事",
-      "date": "2026年11月17日",
-      "agency": "環境省",
-      "location": "福島県",
-      "cats": "0041",
-      "deadline": "2027年02月24日",
-      "paKind": "入札公告（建設工事）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408430/2026111700250000.html",
-      "key": "national:2026111700250000"
-    },
-    {
-      "xid": 408413,
-      "aid": "2026111700260000",
-      "title": "令和９年度那覇港（新港ふ頭地区）岸壁（－10ｍ）（耐震）築造工事",
-      "date": "2026年11月17日",
-      "agency": "内閣府",
-      "location": "沖縄県",
-      "cats": "0000",
-      "deadline": "",
-      "paKind": "競争参加資格に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408413/2026111700260000.html",
-      "key": "national:2026111700260000"
-    },
-    {
-      "xid": 408429,
-      "aid": "2026111700270001",
-      "title": "「AI for Science向けスーパーコンピュータ理究Ⅱ」一式",
-      "date": "2026年11月17日",
-      "agency": "国立研究開発法人理化学研究所",
-      "location": "兵庫県",
-      "cats": "0014",
-      "deadline": "2027年01月04日",
-      "paKind": "資料提供招請に関する公表",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408429/2026111700270001.html",
-      "key": "national:2026111700270001"
-    },
-    {
-      "xid": 408416,
-      "aid": "2026111700280001",
-      "title": "病院情報システム一式及び７年間の保守業務委託",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人国立病院機構",
-      "location": "三重県",
-      "cats": "0027|0071",
-      "deadline": "2026年12月17日",
-      "paKind": "資料提供招請に関する公表",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408416/2026111700280001.html",
-      "key": "national:2026111700280001"
-    },
-    {
-      "xid": 408418,
-      "aid": "2026111700290000",
-      "title": "短波監視施設　広域イーサネット通信回線等提供の請負（令和９年度～令和11年度）　一式",
-      "date": "2026年11月17日",
-      "agency": "総務省",
-      "location": "東京都",
-      "cats": "0029|0067",
-      "deadline": "2026年12月18日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408418/2026111700290000.html",
-      "key": "national:2026111700290000"
-    },
-    {
-      "xid": 408419,
-      "aid": "2026111700310001",
-      "title": "人事給与システム（ＣＯＭＰＡＮＹ）バージョンアップ　一式",
-      "date": "2026年11月17日",
-      "agency": "国立大学法人",
-      "location": "広島県",
-      "cats": "0027|0071",
-      "deadline": "",
-      "paKind": "随意契約に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408419/2026111700310001.html",
-      "key": "national:2026111700310001"
-    },
-    {
-      "xid": 408420,
-      "aid": "2026111700320001",
-      "title": "Wiley-Blackwell電子ジャーナルの利用　一式",
-      "date": "2026年11月17日",
-      "agency": "国立大学法人",
-      "location": "神奈川県",
-      "cats": "0027|0071",
-      "deadline": "",
-      "paKind": "随意契約に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408420/2026111700320001.html",
-      "key": "national:2026111700320001"
-    },
-    {
-      "xid": 408421,
-      "aid": "2026111700330001",
-      "title": "2027年Springer Nature eBook Collections STM Full Collection+ HSS 5 Subject Collections　一式",
-      "date": "2026年11月17日",
-      "agency": "国立大学法人",
-      "location": "神奈川県",
-      "cats": "0027|0071",
-      "deadline": "",
-      "paKind": "随意契約に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408421/2026111700330001.html",
-      "key": "national:2026111700330001"
-    },
-    {
-      "xid": 408422,
-      "aid": "2026111700340001",
-      "title": "Springer Nature電子ジャーナルの利用　一式",
-      "date": "2026年11月17日",
-      "agency": "国立大学法人",
-      "location": "神奈川県",
-      "cats": "0027|0071",
-      "deadline": "",
-      "paKind": "随意契約に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408422/2026111700340001.html",
-      "key": "national:2026111700340001"
-    },
-    {
-      "xid": 408423,
-      "aid": "2026111700350001",
-      "title": "2027年度　拠点局ニュース送出設備の部分更新　一式",
-      "date": "2026年11月17日",
-      "agency": "日本放送協会",
-      "location": "東京都",
-      "cats": "0014|0027|0071",
-      "deadline": "",
-      "paKind": "随意契約に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408423/2026111700350001.html",
-      "key": "national:2026111700350001"
-    },
-    {
-      "xid": 408424,
-      "aid": "2026111700350002",
-      "title": "2027年度　放送局ニュース送出設備の部分更新　一式",
-      "date": "2026年11月17日",
-      "agency": "日本放送協会",
-      "location": "東京都",
-      "cats": "0014|0027|0071",
-      "deadline": "",
-      "paKind": "随意契約に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408424/2026111700350002.html",
-      "key": "national:2026111700350002"
-    },
-    {
-      "xid": 408526,
-      "aid": "20261117a0903001",
-      "title": "注射薬自動払出装置調達",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人地域医療機能推進機構",
-      "location": "京都府",
-      "cats": "0022",
-      "deadline": "2027年01月04日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408526/20261117a0903001.html",
-      "key": "national:20261117a0903001"
-    },
-    {
-      "xid": 408527,
-      "aid": "20261117a0904002",
-      "title": "中部療護センター 放射性医薬品合成設備の設置 一式",
-      "date": "2026年11月17日",
-      "agency": "独立行政法人自動車事故対策機構",
-      "location": "東京都",
-      "cats": "0022|0031",
-      "deadline": "2026年12月28日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408527/20261117a0904002.html",
-      "key": "national:20261117a0904002"
     },
     {
       "xid": 408459,
@@ -9820,20 +8630,6 @@
       "key": "national:2026112400840001"
     },
     {
-      "xid": 408826,
-      "aid": "2026112400880001",
-      "title": "2027年地方紙新聞広告の実施　一式",
-      "date": "2026年11月24日",
-      "agency": "日本中央競馬会",
-      "location": "東京都",
-      "cats": "0073",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408826/2026112400880001.html",
-      "key": "national:2026112400880001"
-    },
-    {
       "xid": 408827,
       "aid": "2026112400890000",
       "title": "電子カルテネットワーク無線エリア拡張作業　１式",
@@ -12914,20 +11710,6 @@
       "key": "national:2026112600510001"
     },
     {
-      "xid": 409261,
-      "aid": "2026112600520000",
-      "title": "令和９年度ガバメントソリューションサービスに係る端末の借入等　１式",
-      "date": "2026年11月26日",
-      "agency": "デジタル庁",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409261/2026112600520000.html",
-      "key": "national:2026112600520000"
-    },
-    {
       "xid": 409262,
       "aid": "2026112600530001",
       "title": "令和９年度高等学校等就学支援金事務処理システムのアプリケーション改修業務　一式",
@@ -13978,48 +12760,6 @@
       "key": "national:2026112700550000"
     },
     {
-      "xid": 409361,
-      "aid": "2026112700560000",
-      "title": "保育業務施設管理プラットフォームの改修業務等（令和９年度）一式",
-      "date": "2026年11月27日",
-      "agency": "こども家庭庁",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409361/2026112700560000.html",
-      "key": "national:2026112700560000"
-    },
-    {
-      "xid": 409363,
-      "aid": "2026112700580001",
-      "title": "令和９年度組織認証基盤に関する調査研究業務　一式",
-      "date": "2026年11月27日",
-      "agency": "デジタル庁",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409363/2026112700580001.html",
-      "key": "national:2026112700580001"
-    },
-    {
-      "xid": 409434,
-      "aid": "2026112700580002",
-      "title": "令和９年度ＧビズＩＤ改善業務　一式",
-      "date": "2026年11月27日",
-      "agency": "デジタル庁",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409434/2026112700580002.html",
-      "key": "national:2026112700580002"
-    },
-    {
       "xid": 409365,
       "aid": "2026112700590001",
       "title": "令和９年度外国人出入国情報システム等に係る運用支援業務　一式",
@@ -14090,20 +12830,6 @@
       "key": "national:2026112700630000"
     },
     {
-      "xid": 409370,
-      "aid": "2026112700640000",
-      "title": "令和９年度環境再生プラザの運営及び情報発信業務　一式",
-      "date": "2026年11月27日",
-      "agency": "環境省",
-      "location": "福島県",
-      "cats": "0073",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409370/2026112700640000.html",
-      "key": "national:2026112700640000"
-    },
-    {
       "xid": 409373,
       "aid": "2026112700660001",
       "title": "文書管理システム更新及び運用・保守業務　一式",
@@ -14144,20 +12870,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409375/2026112700680001.html",
       "key": "national:2026112700680001"
-    },
-    {
-      "xid": 409433,
-      "aid": "2026112700690000",
-      "title": "中退共電算システムに係る委託事業主団体・委託保険会社向け追加申込書取扱手数料支払機能追加等改修業務　一式",
-      "date": "2026年11月27日",
-      "agency": "独立行政法人勤労者退職金共済機構",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月17日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409433/2026112700690000.html",
-      "key": "national:2026112700690000"
     },
     {
       "xid": 409355,
@@ -14564,20 +13276,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409349/2026112700950000.html",
       "key": "national:2026112700950000"
-    },
-    {
-      "xid": 409500,
-      "aid": "20261127a0903002",
-      "title": "移動式デジタル式汎用Ｘ線透視診断装置 一式",
-      "date": "2026年11月27日",
-      "agency": "独立行政法人地域医療機能推進機構",
-      "location": "島根県",
-      "cats": "0022",
-      "deadline": "2026年12月17日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409500/20261127a0903002.html",
-      "key": "national:20261127a0903002"
     },
     {
       "xid": 409502,
