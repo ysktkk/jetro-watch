@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-21T14:58:31Z",
+  "collected_at": "2026-12-22T13:52:28Z",
   "source": "static_json",
   "window": {
-    "from": "2026/11/21",
-    "to": "2026/12/21"
+    "from": "2026/11/22",
+    "to": "2026/12/22"
   },
-  "server_total": 1893,
-  "collected": 1893,
+  "server_total": 1878,
+  "collected": 1878,
   "count_match": true,
   "by_feed": {
-    "local": 287,
-    "national": 1606
+    "local": 280,
+    "national": 1598
   },
   "new_count": 0,
   "new_by_feed": {
@@ -188,20 +188,6 @@
       "key": "local:0ac39fe5f145e5b0"
     },
     {
-      "xid": 84245,
-      "aid": "0b13ff52752dfb6e",
-      "title": "手術用顕微鏡システムの賃貸借",
-      "date": "2026年12月10日",
-      "agency": "地方独立行政法人神奈川県立病院機構",
-      "location": "神奈川県",
-      "cats": "0022|0031",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/0b13ff52752dfb6e.html",
-      "key": "local:0b13ff52752dfb6e"
-    },
-    {
       "xid": 84009,
       "aid": "0c75f4505ae5b417",
       "title": "高精度放射線治療装置システム一式の購入",
@@ -256,20 +242,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/111b2ce1f181e1e9.html",
       "key": "local:111b2ce1f181e1e9"
-    },
-    {
-      "xid": 83908,
-      "aid": "13b5cb7495e33806",
-      "title": "内視鏡システムの借入れ",
-      "date": "2026年11月26日",
-      "agency": "地方独立行政法人東京都立病院機構",
-      "location": "東京都",
-      "cats": "0022|0031",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/13b5cb7495e33806.html",
-      "key": "local:13b5cb7495e33806"
     },
     {
       "xid": 83849,
@@ -550,20 +522,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/24d49c6213299fc5.html",
       "key": "local:24d49c6213299fc5"
-    },
-    {
-      "xid": 83874,
-      "aid": "257438dc77b34e5c",
-      "title": "エックス線撮影装置の買入れ",
-      "date": "2026年11月25日",
-      "agency": "地方独立行政法人東京都立病院機構",
-      "location": "東京都",
-      "cats": "0022|0031",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/257438dc77b34e5c.html",
-      "key": "local:257438dc77b34e5c"
     },
     {
       "xid": 83870,
@@ -2568,20 +2526,6 @@
       "key": "local:a820f10029d16390"
     },
     {
-      "xid": 83907,
-      "aid": "a862717b41abd9e8",
-      "title": "生理検査システムの借入れ",
-      "date": "2026年11月26日",
-      "agency": "地方独立行政法人東京都立病院機構",
-      "location": "東京都",
-      "cats": "0022|0031",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/a862717b41abd9e8.html",
-      "key": "local:a862717b41abd9e8"
-    },
-    {
       "xid": 83992,
       "aid": "a8b921f7e25d6dd9",
       "title": "高速プリンタ等リース",
@@ -2762,20 +2706,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/b70dbcce1d89da17.html",
       "key": "local:b70dbcce1d89da17"
-    },
-    {
-      "xid": 84174,
-      "aid": "b806dfc8c75d4c11",
-      "title": "ア　A重油（室蘭A地区）（１リットル当たりの単価）　17,000リットル イ　A重油（室蘭B地区）（１リットル当たりの単価）　12,000リットル ウ　A重油（室蘭C地区）（１リットル当たりの単価）　22,000リットル エ　A重油（室蘭D地区）（１リットル当たりの単価）　31,000リットル オ　A重油（登別地区）（１リットル当たりの単価）　19,000リットル アからオまでについては、それぞれの入札とする。",
-      "date": "2026年12月08日",
-      "agency": "北海道",
-      "location": "北海道",
-      "cats": "0002",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/b806dfc8c75d4c11.html",
-      "key": "local:b806dfc8c75d4c11"
     },
     {
       "xid": 84249,
@@ -3576,20 +3506,6 @@
       "key": "local:e67c78c638a6e241"
     },
     {
-      "xid": 83910,
-      "aid": "e7568063c87fe849",
-      "title": "重症系部門システムの借入れ(保守込みリース契約)",
-      "date": "2026年11月26日",
-      "agency": "地方独立行政法人東京都立病院機構",
-      "location": "東京都",
-      "cats": "0014|0027|0082",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/e7568063c87fe849.html",
-      "key": "local:e7568063c87fe849"
-    },
-    {
       "xid": 84273,
       "aid": "e834799f7a4f68e7",
       "title": "兵庫県立がんセンター 病院情報システム運用管理業務委託に係るプロポーザル",
@@ -3714,20 +3630,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/f28b50cdb08de83a.html",
       "key": "local:f28b50cdb08de83a"
-    },
-    {
-      "xid": 83909,
-      "aid": "f2f5b5fbd8e6f16c",
-      "title": "放射線部門情報統合システム用機器等の借入れ",
-      "date": "2026年11月26日",
-      "agency": "地方独立行政法人東京都立病院機構",
-      "location": "東京都",
-      "cats": "0022|0031",
-      "deadline": "2026年12月21日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/f2f5b5fbd8e6f16c.html",
-      "key": "local:f2f5b5fbd8e6f16c"
     },
     {
       "xid": 83839,
@@ -4064,34 +3966,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408724/2026112400020001.html",
       "key": "national:2026112400020001"
-    },
-    {
-      "xid": 408725,
-      "aid": "2026112400030001",
-      "title": "刑事手続ＤＸにおける捜査・公判業務支援アプリの開発業務の請負　一式",
-      "date": "2026年11月24日",
-      "agency": "法務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月21日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408725/2026112400030001.html",
-      "key": "national:2026112400030001"
-    },
-    {
-      "xid": 409115,
-      "aid": "2026112400040001",
-      "title": "令和８年度デジタルフォレンジックシステム機器更改　一式",
-      "date": "2026年11月24日",
-      "agency": "法務省",
-      "location": "東京都",
-      "cats": "0014|0027|0071",
-      "deadline": "2026年12月21日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409115/2026112400040001.html",
-      "key": "national:2026112400040001"
     },
     {
       "xid": 408726,
@@ -4554,20 +4428,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/408753/2026112400360002.html",
       "key": "national:2026112400360002"
-    },
-    {
-      "xid": 409110,
-      "aid": "2026112400370001",
-      "title": "Ａ　小型二軸混練機　一式、Ｂ　透過型電子顕微鏡用その場観察ナノインデンターホルダ　一式、Ｃ　ペロブスカイト太陽電池用インクジェット製膜装置　一式",
-      "date": "2026年11月24日",
-      "agency": "国立大学法人",
-      "location": "東京都",
-      "cats": "0024",
-      "deadline": "2026年12月21日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409110/2026112400370001.html",
-      "key": "national:2026112400370001"
     },
     {
       "xid": 408754,
@@ -10562,34 +10422,6 @@
       "key": "national:2026113000330000"
     },
     {
-      "xid": 409469,
-      "aid": "2026113000340001",
-      "title": "解析用高速演算装置（2027型）１式",
-      "date": "2026年11月30日",
-      "agency": "国家公安委員会（警察庁）",
-      "location": "東京都",
-      "cats": "0014",
-      "deadline": "2026年12月21日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409469/2026113000340001.html",
-      "key": "national:2026113000340001"
-    },
-    {
-      "xid": 409472,
-      "aid": "2026113000350001",
-      "title": "ライブスキャナ　335式",
-      "date": "2026年11月30日",
-      "agency": "国家公安委員会（警察庁）",
-      "location": "東京都",
-      "cats": "0024",
-      "deadline": "2026年12月21日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409472/2026113000350001.html",
-      "key": "national:2026113000350001"
-    },
-    {
       "xid": 409473,
       "aid": "2026113000360001",
       "title": "受入機関データベースシステムの更改に係る設計・開発等に係る工程管理等支援業務　一式",
@@ -10616,20 +10448,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409474/2026113000370001.html",
       "key": "national:2026113000370001"
-    },
-    {
-      "xid": 409475,
-      "aid": "2026113000380000",
-      "title": "非常勤職員用パソコン等の購入（令和９年度整備分）（非訟・家事）　一式",
-      "date": "2026年11月30日",
-      "agency": "最高裁判所",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月21日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409475/2026113000380000.html",
-      "key": "national:2026113000380000"
     },
     {
       "xid": 409477,
@@ -16596,20 +16414,6 @@
       "key": "national:2026120400530001"
     },
     {
-      "xid": 410188,
-      "aid": "2026120400540000",
-      "title": "アジア経済研究所で使用する電気の供給　一式　予定契約電力526kW　予定使用電力量1，856，955kWh",
-      "date": "2026年12月04日",
-      "agency": "独立行政法人日本貿易振興機構",
-      "location": "東京都",
-      "cats": "0026",
-      "deadline": "2026年12月21日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410188/2026120400540000.html",
-      "key": "national:2026120400540000"
-    },
-    {
       "xid": 410187,
       "aid": "2026120400550000",
       "title": "「令和９・10年度「経営支援システム」に係る運用保守業務」　一式",
@@ -20962,20 +20766,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410589/2026121000260000.html",
       "key": "national:2026121000260000"
-    },
-    {
-      "xid": 410590,
-      "aid": "2026121000270000",
-      "title": "令和９年度農林水産省地理情報共通管理システム運用保守等業務　一式",
-      "date": "2026年12月10日",
-      "agency": "農林水産省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月21日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410590/2026121000270000.html",
-      "key": "national:2026121000270000"
     },
     {
       "xid": 410591,
