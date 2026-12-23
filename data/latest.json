@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-22T13:52:28Z",
+  "collected_at": "2026-12-23T13:36:43Z",
   "source": "static_json",
   "window": {
-    "from": "2026/11/22",
-    "to": "2026/12/22"
+    "from": "2026/11/23",
+    "to": "2026/12/23"
   },
-  "server_total": 1878,
-  "collected": 1878,
+  "server_total": 1868,
+  "collected": 1868,
   "count_match": true,
   "by_feed": {
-    "local": 280,
-    "national": 1598
+    "local": 278,
+    "national": 1590
   },
   "new_count": 0,
   "new_by_feed": {
@@ -2050,20 +2050,6 @@
       "key": "local:8ca5572a9034d1ba"
     },
     {
-      "xid": 83942,
-      "aid": "8ccac2933df75d69",
-      "title": "生体情報モニタシステム 一式",
-      "date": "2026年11月27日",
-      "agency": "滋賀県",
-      "location": "滋賀県",
-      "cats": "0022|0031",
-      "deadline": "2026年12月22日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/8ccac2933df75d69.html",
-      "key": "local:8ccac2933df75d69"
-    },
-    {
       "xid": 84234,
       "aid": "8d326b80ef8c663d",
       "title": "千曲川流域下水道上流処理区終末処理場で使用する電気 契約電力　1,950ｋＷ　予定使用電力量　13,830,000ｋＷ h",
@@ -3882,20 +3868,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/ff35ada718797399.html",
       "key": "local:ff35ada718797399"
-    },
-    {
-      "xid": 84122,
-      "aid": "ff621d703e34a7f9",
-      "title": "県立広島病院院内滅菌洗浄等業務",
-      "date": "2026年12月04日",
-      "agency": "地方独立行政法人広島県立病院機構",
-      "location": "広島県",
-      "cats": "0034",
-      "deadline": "2026年12月22日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/ff621d703e34a7f9.html",
-      "key": "local:ff621d703e34a7f9"
     },
     {
       "xid": 84142,
@@ -9540,20 +9512,6 @@
       "key": "national:2026112700540000"
     },
     {
-      "xid": 409355,
-      "aid": "2026112700700000",
-      "title": "「令和９年度業務用クライアントパソコンの調達および導入業務」　一式",
-      "date": "2026年11月27日",
-      "agency": "独立行政法人中小企業基盤整備機構",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409355/2026112700700000.html",
-      "key": "national:2026112700700000"
-    },
-    {
       "xid": 409364,
       "aid": "2026112700710001",
       "title": "2027年度春季テレビパブリシティ等の実施　一式",
@@ -12072,62 +12030,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409600/2026120100970001.html",
       "key": "national:2026120100970001"
-    },
-    {
-      "xid": 409601,
-      "aid": "2026120100980001",
-      "title": "SPring―８の既存機器の解体・撤去・搬出・処分　一式",
-      "date": "2026年12月01日",
-      "agency": "国立研究開発法人理化学研究所",
-      "location": "埼玉県",
-      "cats": "0078",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409601/2026120100980001.html",
-      "key": "national:2026120100980001"
-    },
-    {
-      "xid": 409602,
-      "aid": "2026120100990001",
-      "title": "オナセムノゲン　アベパルボベク　一式",
-      "date": "2026年12月01日",
-      "agency": "国立大学法人",
-      "location": "東京都",
-      "cats": "0004",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409602/2026120100990001.html",
-      "key": "national:2026120100990001"
-    },
-    {
-      "xid": 409603,
-      "aid": "2026120100990002",
-      "title": "スーパー神岡実験用電子計算機システム追加ディスク　一式",
-      "date": "2026年12月01日",
-      "agency": "国立大学法人",
-      "location": "東京都",
-      "cats": "0014",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409603/2026120100990002.html",
-      "key": "national:2026120100990002"
-    },
-    {
-      "xid": 409605,
-      "aid": "2026120101000001",
-      "title": "アクティブ電磁波セキュリティ評価装置　一式",
-      "date": "2026年12月01日",
-      "agency": "国立大学法人",
-      "location": "奈良県",
-      "cats": "0024",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409605/2026120101000001.html",
-      "key": "national:2026120101000001"
     },
     {
       "xid": 409980,
@@ -14832,20 +14734,6 @@
       "key": "national:2026120200350000"
     },
     {
-      "xid": 410062,
-      "aid": "2026120200360000",
-      "title": "診療報酬改定ＤＸにおける労災版共通算定モジュールの運用開始に伴う運用・保守等業務一式（令和９年度開始）",
-      "date": "2026年12月02日",
-      "agency": "厚生労働省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410062/2026120200360000.html",
-      "key": "national:2026120200360000"
-    },
-    {
       "xid": 410043,
       "aid": "2026120200370000",
       "title": "令和９年度・令和10年度農林水産省クラウド運用及び移行支援業務　一式",
@@ -14858,20 +14746,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410043/2026120200370000.html",
       "key": "national:2026120200370000"
-    },
-    {
-      "xid": 410044,
-      "aid": "2026120200380000",
-      "title": "オンプレミス基盤用ストレージ一式の導入に係るハードウェア等賃貸借及び保守等業務　一式",
-      "date": "2026年12月02日",
-      "agency": "経済産業省",
-      "location": "東京都",
-      "cats": "0014",
-      "deadline": "2026年12月22日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410044/2026120200380000.html",
-      "key": "national:2026120200380000"
     },
     {
       "xid": 410046,
@@ -19926,20 +19800,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410510/2026120900170001.html",
       "key": "national:2026120900170001"
-    },
-    {
-      "xid": 410522,
-      "aid": "2026120900180001",
-      "title": "令和８年度医療機器調達　一式",
-      "date": "2026年12月09日",
-      "agency": "独立行政法人国立病院機構",
-      "location": "京都府",
-      "cats": "0022|0031",
-      "deadline": "2026年12月22日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410522/2026120900180001.html",
-      "key": "national:2026120900180001"
     },
     {
       "xid": 410521,
