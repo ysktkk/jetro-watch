@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-23T13:36:43Z",
+  "collected_at": "2026-12-24T13:42:01Z",
   "source": "static_json",
   "window": {
-    "from": "2026/11/23",
-    "to": "2026/12/23"
+    "from": "2026/11/24",
+    "to": "2026/12/24"
   },
-  "server_total": 1868,
-  "collected": 1868,
+  "server_total": 1858,
+  "collected": 1858,
   "count_match": true,
   "by_feed": {
-    "local": 278,
-    "national": 1590
+    "local": 277,
+    "national": 1581
   },
   "new_count": 0,
   "new_by_feed": {
@@ -3532,20 +3532,6 @@
       "feed": "local",
       "url": "https://www.jetro.go.jp/gov_procurement/local/articles/edc8e9f0c4db1551.html",
       "key": "local:edc8e9f0c4db1551"
-    },
-    {
-      "xid": 84123,
-      "aid": "ee8433cdb44b9128",
-      "title": "４K・３D外視鏡・内視鏡一式",
-      "date": "2026年12月04日",
-      "agency": "公立大学法人福島県立医科大学",
-      "location": "福島県",
-      "cats": "0022|0031",
-      "deadline": "2026年12月23日",
-      "paKind": "",
-      "feed": "local",
-      "url": "https://www.jetro.go.jp/gov_procurement/local/articles/ee8433cdb44b9128.html",
-      "key": "local:ee8433cdb44b9128"
     },
     {
       "xid": 84114,
@@ -7804,20 +7790,6 @@
       "key": "national:2026112600010003"
     },
     {
-      "xid": 409219,
-      "aid": "2026112600020001",
-      "title": "事件記録データ等管理システム（仮）運用管理支援業務及びアプリケーション等保守業務の請負　一式",
-      "date": "2026年11月26日",
-      "agency": "法務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "入札公告\r\n（物品・サービス一般）",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409219/2026112600020001.html",
-      "key": "national:2026112600020001"
-    },
-    {
       "xid": 409220,
       "aid": "2026112600030000",
       "title": "①九段第３合同庁舎・千代田区役所本庁舎で使用する電気、②財務本省施設等機関５施設で使用する電気",
@@ -10378,34 +10350,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409470/2026113000330000.html",
       "key": "national:2026113000330000"
-    },
-    {
-      "xid": 409473,
-      "aid": "2026113000360001",
-      "title": "受入機関データベースシステムの更改に係る設計・開発等に係る工程管理等支援業務　一式",
-      "date": "2026年11月30日",
-      "agency": "法務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409473/2026113000360001.html",
-      "key": "national:2026113000360001"
-    },
-    {
-      "xid": 409474,
-      "aid": "2026113000370001",
-      "title": "受入機関データベースシステムの更改に係る設計・開発等業務",
-      "date": "2026年11月30日",
-      "agency": "法務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/409474/2026113000370001.html",
-      "key": "national:2026113000370001"
     },
     {
       "xid": 409477,
@@ -14720,48 +14664,6 @@
       "key": "national:2026120200340000"
     },
     {
-      "xid": 410037,
-      "aid": "2026120200350000",
-      "title": "こども性暴力防止法に関する情報システムの設計開発に係る工程管理支援等業務",
-      "date": "2026年12月02日",
-      "agency": "こども家庭庁",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410037/2026120200350000.html",
-      "key": "national:2026120200350000"
-    },
-    {
-      "xid": 410043,
-      "aid": "2026120200370000",
-      "title": "令和９年度・令和10年度農林水産省クラウド運用及び移行支援業務　一式",
-      "date": "2026年12月02日",
-      "agency": "農林水産省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410043/2026120200370000.html",
-      "key": "national:2026120200370000"
-    },
-    {
-      "xid": 410046,
-      "aid": "2026120200390000",
-      "title": "次期基盤PJ調達①(業務システム移行)のためのソフトウェアライセンス等のリース(４環境用)",
-      "date": "2026年12月02日",
-      "agency": "沖縄振興開発金融公庫",
-      "location": "沖縄県",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410046/2026120200390000.html",
-      "key": "national:2026120200390000"
-    },
-    {
       "xid": 410045,
       "aid": "2026120200410001",
       "title": "国内ウェブサイトの包括的な収集・保存・提供に係る予備的調査",
@@ -15294,20 +15196,6 @@
       "key": "national:2026120300260001"
     },
     {
-      "xid": 410098,
-      "aid": "2026120300270001",
-      "title": "法制執務業務支援システム（e-LAWS）の法令データ整備の委託　一式",
-      "date": "2026年12月03日",
-      "agency": "法務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410098/2026120300270001.html",
-      "key": "national:2026120300270001"
-    },
-    {
       "xid": 410100,
       "aid": "2026120300280001",
       "title": "令和９年度出入国管理業務個人識別情報システム等に係る運用支援業務",
@@ -15320,34 +15208,6 @@
       "feed": "national",
       "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410100/2026120300280001.html",
       "key": "national:2026120300280001"
-    },
-    {
-      "xid": 410119,
-      "aid": "2026120300290001",
-      "title": "令和９年度調達在外本官用モバイルパソコン等の賃貸借保守　１式",
-      "date": "2026年12月03日",
-      "agency": "外務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410119/2026120300290001.html",
-      "key": "national:2026120300290001"
-    },
-    {
-      "xid": 410101,
-      "aid": "2026120300290002",
-      "title": "令和９年度調達本省用モバイルパソコン等の賃貸借保守一式",
-      "date": "2026年12月03日",
-      "agency": "外務省",
-      "location": "東京都",
-      "cats": "0027|0071",
-      "deadline": "2026年12月23日",
-      "paKind": "意見招請に関する公示",
-      "feed": "national",
-      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/410101/2026120300290002.html",
-      "key": "national:2026120300290002"
     },
     {
       "xid": 410102,
