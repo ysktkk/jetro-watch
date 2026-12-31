@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-30T14:07:50Z",
+  "collected_at": "2026-12-31T14:21:39Z",
   "source": "static_json",
   "window": {
-    "from": "2026/11/30",
-    "to": "2026/12/30"
+    "from": "2026/12/01",
+    "to": "2026/12/31"
   },
-  "server_total": 1346,
-  "collected": 1346,
+  "server_total": 1275,
+  "collected": 1275,
   "count_match": true,
   "by_feed": {
-    "local": 215,
-    "national": 1131
+    "local": 189,
+    "national": 1086
   },
   "new_by_feed": {
     "local": 0,
